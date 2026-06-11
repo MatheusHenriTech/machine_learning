@@ -1,0 +1,1 @@
+base_credit3 = base_credit.drop(base_credit[base_credit['person_age'] > 120].index)
