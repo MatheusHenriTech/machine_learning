@@ -1,1 +1,1 @@
-base_credit3 = base_credit.drop(base_credit[base_credit['person_age'] > 120].index)
+print(tree.plot_tree(arvore_risco_credito, feature_names=previsores, class_names=arvore_risco_credito.classes_, filled=True))
