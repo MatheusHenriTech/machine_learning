@@ -10,6 +10,7 @@ from sklearn.tree import Decision
 from sklearn.ensemble import RandomForestClassifier
 import pickle
 
+
 with open('risco_credito.pkl', 'rb') as f:
     X_risco_credito, y_risco_credito = pickle.load(f)
 
